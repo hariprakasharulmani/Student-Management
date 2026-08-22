@@ -1,0 +1,145 @@
+<!-- <h1>Student Management System</h1>
+
+<h2>Student List</h2>
+
+<div *ngFor="let student of students">
+
+  <h3>{{ student.name }}</h3>
+
+  <p>Register Number: {{ student.registerNumber }}</p>
+  <p>Department: {{ student.department }}</p>
+  <p>Location: {{ student.location }}</p>
+  <p>
+    Day Scholar:
+    {{ student.dayScholar ? 'Yes' : 'No' }}
+  </p>
+
+  <hr>
+
+</div> -->
+<!-- 
+<h2>Student List</h2>
+
+<p>Total students: {{ students.length }}</p>
+
+<div *ngFor="let student of students">
+  <p>Name: {{ student.name }}</p>
+  <p>Register Number: {{ student.registerNumber }}</p>
+  <hr>
+</div> -->
+
+<!-- <h2>Student List</h2>
+
+<table border="1">
+
+  <thead>
+    <tr>
+      <th>Register Number</th>
+      <th>Name</th>
+      <th>Department</th>
+      <th>Location</th>
+      <th>Day Scholar</th>
+    </tr>
+  </thead>
+
+  <tbody>
+
+    <tr *ngFor="let student of students">
+
+      <td>{{ student.registerNumber }}</td>
+
+      <td>{{ student.name }}</td>
+
+      <td>{{ student.department }}</td>
+
+      <td>{{ student.location }}</td>
+
+      <td>{{ student.dayScholar ? 'Yes' : 'No' }}</td>
+
+    </tr>
+
+  </tbody>
+
+</table> -->
+
+
+<!-- <h2>Student List</h2>
+
+<table border="1">
+
+  <thead>
+    <tr>
+      <th>Register Number</th>
+      <th>Name</th>
+      <th>Department</th>
+      <th>Location</th>
+      <th>Day Scholar</th>
+    </tr>
+  </thead>
+
+  <tbody>
+
+    <tr *ngFor="let student of students">
+
+      <td>{{ student.registerNumber }}</td>
+
+      <td>{{ student.name }}</td>
+
+      <td>{{ student.department }}</td>
+
+      <td>{{ student.location }}</td>
+
+      <td>
+        {{ student.dayScholar ? 'Yes' : 'No' }}
+      </td>
+
+    </tr>
+
+  </tbody>
+
+</table> -->
+
+<h1>Student Management Application</h1>
+
+<nav>
+  <a routerLink="/students">Students</a> |
+  <a routerLink="/add-student">Add Student</a>
+</nav>
+
+<hr>
+
+<h2>Student List</h2>
+
+<table border="1">
+
+  <thead>
+    <tr>
+      <th>Register Number</th>
+      <th>Name</th>
+      <th>Department</th>
+      <th>Location</th>
+      <th>Day Scholar</th>
+    </tr>
+  </thead>
+
+  <tbody>
+
+    <tr *ngFor="let student of students">
+
+      <td>{{ student.registerNumber }}</td>
+
+      <td>{{ student.name }}</td>
+
+      <td>{{ student.department }}</td>
+
+      <td>{{ student.location }}</td>
+
+      <td>
+        {{ student.dayScholar ? 'Yes' : 'No' }}
+      </td>
+
+    </tr>
+
+  </tbody>
+
+</table>

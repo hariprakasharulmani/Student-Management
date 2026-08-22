@@ -1,0 +1,61 @@
+<h2>Add Student</h2>
+
+<form (ngSubmit)="addStudent()">
+
+  <label>Register Number:</label>
+  <input
+    type="number"
+    [(ngModel)]="student.registerNumber"
+    name="registerNumber"
+    required
+  >
+
+  <br><br>
+
+  <label>Name:</label>
+  <input
+    type="text"
+    [(ngModel)]="student.name"
+    name="name"
+    required
+  >
+
+  <br><br>
+
+  <label>Department:</label>
+  <input
+    type="text"
+    [(ngModel)]="student.department"
+    name="department"
+    required
+  >
+
+  <br><br>
+
+  <label>Location:</label>
+  <input
+    type="text"
+    [(ngModel)]="student.location"
+    name="location"
+    required
+  >
+
+  <br><br>
+
+  <label>
+    <input
+      type="checkbox"
+      [(ngModel)]="student.dayScholar"
+      name="dayScholar"
+    >
+
+    Day Scholar
+  </label>
+
+  <br><br>
+
+  <button type="submit">
+    Add Student
+  </button>
+
+</form>
